@@ -17,10 +17,10 @@ These are defined in the Parameters function and they include:
 |initial_miracidia_days| no.of days miracidia will age into cercariae larvae|1|
 |init_env_cercariae| initial no of cercaria in the environment|1e+08|
 |worm_stages| number of stages in the worm. Having 1 stage will result to a Gamma distribution|1|
-|contact_rate| global contact rate for the uptake of larvae from the environment|0.03 - 0.18|
+|contact_rate| global contact rate for the uptake of larvae from the environment|Varies according to study population: 0.03 - 0.18|
 |max_fec_contact_rate_product| product of max fecundity and the contact rate in the population. Setting this to a desired value is often a good way to ensure that the epidemic stays within a reasonable range, as when the max fecundity increases, if the contact rate doesn't decrease appropriately, then the behaviour of the outbreak can be unrealistically difficult to control.|
-|max_fecundity| expected no. of eggs from a single worm|0.05 - 0.34 eggs/ worm pair for *S.mansoni* and 5.2 eggs/worm/10ml specimen in *S.haematobium*|
-|age_contact_rates| contact rate for the uptake of larvae from the environment for the chosen age groups|
+|max_fecundity| expected no. of eggs from a single worm|0.05 - 0.34 eggs/ worm pair for *S.mansoni* and 3 to 5.2 eggs/worm/10ml specimen in *S.haematobium*|
+|age_contact_rates| contact rate for the uptake of larvae from the environment for the chosen age groups|[0.004484305, 0.538116592, 0.448430493, 0.008968610]|
 |ages_for_contacts|  age groups for specifying contact rates|
 |contact_rate_by_age_array|array holding contact rate for each age|
 |mda_adherence| proportion of people who adhere to the MDA|
@@ -35,7 +35,7 @@ These are defined in the Parameters function and they include:
 |miracidia_survival| proportion of miracidia that survive from one time point to the next|
 |death_prob_by_age| probability of dying each year, specified by age|
 |ages_for_death| age ranges for death probabilities|
-|r| aggregation parameter for negative binomially distributed egg production|0.04 - 0.24|
+|r| aggregation parameter for negative binomially distributed egg production|0 - 0.1|
 |vaccine_effectiveness| efficacy of a vaccine if one is used|
 |drug_effectiveness | efficacy of a drug given during MDA|
 |spec_ages| number of individuals by age group|
@@ -44,10 +44,10 @@ These are defined in the Parameters function and they include:
 |use_kato_katz| if 1, use Kato-Katz for egg count, if 0, do not use KK|
 |kato_katz_par| parameter for Gamma distribution if KK is used|
 |heavy_burden_threshold| number of eggs at which an individual is said to have a heavy infection|
-|rate_acquired_immunity| rate at which immunity will be acquired for individuals. This will be multiplied by the cumulative number of worms people have had during their life to decide the level of immunity acquired|
-|M0| if a particular formula of egg production is used, this parameter is required and is a proxy for mean worm burden|
+|rate_acquired_immunity| rate at which immunity will be acquired for individuals. This will be multiplied by the cumulative number of worms people have had during their life to decide the level of immunity acquired|0|
+|M0| if a particular formula of egg production is used, this parameter is required and is a proxy for mean worm burden|20|
 |human_larvae_maturity_time| length of time (in days) after which a cercariae uptake by a human will mature into a worm|
 |egg_sample_size| the proportion of eggs which are sampled from each individual every time we check their burden (between 0 and 1). 1= all eggs in the person are sampled. Typical value for a urine sample may be ~1/100|
 |input_ages| input ages for constructing contact array|
-|input_contact_rates| input contact rates|
-|scenario| can be one of "low adult", "moderate adult" or high adult"|
+|input_contact_rates| input contact rates|[0.01, 1.2, 1, 0.02]|
+|scenario| baseline prevalence scenario| can be one of "low adult", "moderate adult" or "high adult"|
