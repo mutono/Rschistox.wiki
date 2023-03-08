@@ -1,3 +1,4 @@
+# Introduction
 
 This is a package for modelling schistosomiasis treatment in low to high prevalence settings. 
 The model can be used for both *S.haematobium* and *S. mansoni*, and also for treatment of:
