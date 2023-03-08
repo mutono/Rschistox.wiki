@@ -41,7 +41,7 @@ These are defined in the Parameters function and they include:
 |spec_ages| number of individuals by age group|
 |ages_per_index| how many different ages we include in the spec_ages parameter|
 |record_frequency| how often we should record the prevalence in the population during simulation|
-|use_kato_katz| if 1, use Kato-Katz for egg count, if 0, do not use KK|
+|use_kato_katz| egg count |if 1, use Kato-Katz for egg count, if 0, do not use Kato Katz|
 |kato_katz_par| parameter for Gamma distribution if KK is used|
 |heavy_burden_threshold| number of eggs at which an individual is said to have a heavy infection|
 |rate_acquired_immunity| rate at which immunity will be acquired for individuals. This will be multiplied by the cumulative number of worms people have had during their life to decide the level of immunity acquired|0|
