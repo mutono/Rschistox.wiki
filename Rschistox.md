@@ -135,8 +135,9 @@ These are defined in the Parameters function and they include:
 - **collect_prevs()**: collect multiple prevalences within the population and store in appropriate arrays
 - **run_repeated_sims_no_population_change_human_larvae()**: run multiple simulations where the population is aged, but each death is replaced by a birth and larvae are uptaken by humans as larvae
 - **run_repeated_sims_no_population_change_increasing()**: run multiple simulations where aging of the population is not included, larvae are uptaken by humans as worms
-* **run_repeated_sims_no_births_deaths()**: run multiple simulations where aging of the population is not included and larvae are uptaken by humans as worms
-* **run_repeated_sims_no_births_deaths_human_larvae()**: run multiple simulations where aging of the population is not included and larvae are uptaken by humans as larvae
+- **run_repeated_sims_no_births_deaths()**: run multiple simulations where aging of the population is not included and larvae are uptaken by humans as worms
+- **run_repeated_sims_no_births_deaths_human_larvae()**: run multiple simulations where aging of the population is not included and larvae are uptaken by humans as larvae
+- **run_repeated_sims_no_births_deaths_increasing()**: run multiple simulations where aging of the population is not included and larvae are uptaken by humans as worms, and egg production is monotonically increasing
 
 
 
