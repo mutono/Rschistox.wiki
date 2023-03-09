@@ -93,3 +93,53 @@ These are defined in the Parameters function and they include:
 - **make_age_contact_rate_array()**: It creates the contact rate array for each age of individual in the population, based either on a scenario basis ("low adult", "moderate adult" or "high adult"), through the create_contact_settings function, or through specifying an array of age breaks and the desired contact rates for the ages specified by the ages, using the input_ages and input_contact_rates variables.
 - **get_death_age()**:  This creates the initial human population with randomly chosen age, and gender. Predisposition is taken to be gamma distributed
 - **generate_ages_and_deaths()**: Step forward the population by a number of steps, where they go through aging and removing individuals when they pass their age of death. This generates an age distribution in the population which corresponds to the death_prob_by_age and ages_for_deaths parameters, which specify the probability of dying at each age.
+- **create_population()**: create the initial human population with randomly chosen age, and gender.
+- **create_population_specified_ages()**:Create the initial human population with an age distribution specified by the spec_ages variable
+- **update_contact_rate()**: update the contact rate of individuals in the population
+- **cercariae_uptake()**: uptake cercariae into humans, whilst updating cercariae with miracidia.
+- **cercariae_uptake_with_human_larvae()**: uptake cercariae into humans, whilst updating cercariae with matured miracidia.
+- **enact_maturity_function_false()** if false
+- **enact_maturity_function_true()** if true
+- **human_larvae_maturity()**: mature the human larvae into worms after a chosen number of days
+- **miracidia_death()**: Kill a chosen proportion of miracidia in the environment
+- **cercariae_death()**: Kill a chosen proportion of cercariae in the environment
+- **worm_maturity()**: Kill worms within human host
+- **calculate_worm_pairs()**: calculate how many pairs of worms there are in each human host
+- **egg_production()**: produce eggs for individuals, dependent on how many worms they have and the max fecundity and density dependent fecundity of the population
+- **egg_production_increasing()**: produce eggs for individuals, dependent on how many worms they have and the max fecundity and density dependent fecundity of the population
+- **miracidia_production()**: release eggs from individuals into the environment as miracidia. Release is relative to the contact rate with the environment for each individual.
+- **death_of_human()**: Death of humans
+- **birth_of_human()**: Birth of humans
+- **administer_drug()**: administer mda drugs to chosen individuals in the population
+- **administer_vaccine()**:administer vaccine to chosen individuals in the population
+- **mda()**: administer mda in the population
+- **update_mda()**: update when the next mda will take place
+- **create_mda()**: create a set of mda's which will be performed regularly
+- **vac_decay()**: decrease vaccination status for each person by 1 each day
+- **kato_katz()**: calculate number of eggs using kato katz method
+- **count_eggs()**: count the total number of eggs in the human population
+- **get_prevalences()**: calculate the desired prevalences in the human population
+- **save_population_to_file()**: save the environment variables in a specified file
+- **load_population_from_file()**: load the environmental variables saved in the specified file
+- **generate_age_distribution()**: generate a distribution for ages based on a specified demography
+- **specified_age_distribution()**: construct the set of ages, with size N
+- **update_env_to_equilibrium()**:  update the population for a given length of time
+- **update_env_to_equilibrium_human_larvae()**: update the population for a given length of time
+- **update_env_to_equilibrium_increasing()**:update the population for a given length of time. Larvae are uptaken from the environment immediately to worms and eggs are produced using a monotonically increasing function
+- **update_env_constant_population()**: update the population for a given length of time. Here we include deaths and for each death an individual is immediately born. Interventions are included and larvae are immediately uptaken as worms
+- **update_env_constant_population_human_larvae()**: Interventions are included and larvae are uptaken as larvae in the humans.
+- **update_env_constant_population_increasing()**: Interventions are included and larvae are uptaken immediately as worms and egg production follows a monotonically increasing function
+- **update_env_no_births_deaths()**: Interventions are included and larvae are uptaken immediately as worms
+- **update_env_no_births_deaths_human_larvae()**: Interventions are included and larvae are uptaken as larvae in humans
+- **update_env_no_births_deaths_increasing()**: Interventions are included and larvae are uptaken as immediately as worms and egg production is monotonically increasing
+- **collect_prevs()**: collect multiple prevalences within the population and store in appropriate arrays
+- **run_repeated_sims_no_population_change_human_larvae()**: run multiple simulations where the population is aged, but each death is replaced by a birth and larvae are uptaken by humans as larvae
+- **run_repeated_sims_no_population_change_increasing()**: run multiple simulations where aging of the population is not included, larvae are uptaken by humans as worms
+* **run_repeated_sims_no_births_deaths()**: run multiple simulations where aging of the population is not included and larvae are uptaken by humans as worms
+* **run_repeated_sims_no_births_deaths_human_larvae()**: run multiple simulations where aging of the population is not included and larvae are uptaken by humans as larvae
+
+
+
+
+
+
