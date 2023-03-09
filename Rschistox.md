@@ -65,18 +65,18 @@ These are defined in the Parameters function and they include:
 |death_prob_by_age| probability of dying each year, specified by age|
 |ages_for_death| age ranges for death probabilities|
 |r| aggregation parameter for negative binomially distributed egg production|0 - 0.1|
-|vaccine_effectiveness| efficacy of a vaccine if one is used|
-|drug_effectiveness | efficacy of a drug given during MDA|
+|vaccine_effectiveness| efficacy of a vaccine if one is used|0.86|
+|drug_effectiveness | efficacy of a drug given during MDA|0.86|
 |spec_ages| number of individuals by age group|
 |ages_per_index| how many different ages we include in the spec_ages parameter|
-|record_frequency| how often we should record the prevalence in the population during simulation|
+|record_frequency| how often we should record the prevalence in the population during simulation|1/24|
 |use_kato_katz| egg count |if 1, use Kato-Katz for egg count, if 0, do not use Kato Katz|
-|kato_katz_par| parameter for Gamma distribution if KK is used|
-|heavy_burden_threshold| number of eggs at which an individual is said to have a heavy infection|
+|kato_katz_par| parameter for Gamma distribution if KK is used|0.87|
+|heavy_burden_threshold| number of eggs at which an individual is said to have a heavy infection|50|
 |rate_acquired_immunity| rate at which immunity will be acquired for individuals. This will be multiplied by the cumulative number of worms people have had during their life to decide the level of immunity acquired|0|
 |M0| if a particular formula of egg production is used, this parameter is required and is a proxy for mean worm burden|20|
 |human_larvae_maturity_time| length of time (in days) after which a cercariae uptake by a human will mature into a worm|
-|egg_sample_size| the proportion of eggs which are sampled from each individual every time we check their burden (between 0 and 1). 1= all eggs in the person are sampled. Typical value for a urine sample may be ~1/100|
+|egg_sample_size| the proportion of eggs which are sampled from each individual every time we check their burden (between 0 and 1)| 1= all eggs in the person are sampled. Typical value for a urine sample may be ~1/100|
 |input_ages| input ages for constructing contact array|
 |input_contact_rates| input contact rates|[0.01, 1.2, 1, 0.02]|
 |scenario| baseline prevalence scenario| can be one of "low adult", "moderate adult" or "high adult"|
