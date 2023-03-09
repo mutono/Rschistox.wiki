@@ -80,3 +80,16 @@ These are defined in the Parameters function and they include:
 |input_ages| input ages for constructing contact array|
 |input_contact_rates| input contact rates|[0.01, 1.2, 1, 0.02]|
 |scenario| baseline prevalence scenario| can be one of "low adult", "moderate adult" or "high adult"|
+
+# Model functions
+
+- **Human()**: Information about a human individual (age, the pre determined age of death, community they are in, their gender, predisposition to picking up cercariae, the number of larvae, female and male worms and eggs in the individual along with a count of total lifetime eggs. Also it has their age dependent contact rate, adherence and access to interventions).
+
+- **Parameters()**: It takes in all the parameters for the model
+- **out()**: Has the different outputs we are interested in recording. This is the overall population burden, with categories for low, moderate and heavy burdens, along with separate categories for the school age children and adults. Along with these, the time of each result is recorded, so we can subsequently see the prevalence of the outbreak over time.
+- **mda_information()**: Has the information on mda coverage, minimum and maximum age targeted, gender, drug efficacy and the time for the mda to be done.
+- **vaccine_information()**: The information for the vaccine: coverage, minimum and maximum age targeted, gender, drug efficacy and the time for the vaccine to be done along with how long the vaccine provides protection for.
+- **create_contact_settings()**: Create age dependent contact rates based on the scenario for input simulation which is either "low adult", "moderate adult" or "high adult".
+- **make_age_contact_rate_array()**: It creates the contact rate array for each age of individual in the population, based either on a scenario basis ("low adult", "moderate adult" or "high adult"), through the create_contact_settings function, or through specifying an array of age breaks and the desired contact rates for the ages specified by the ages, using the input_ages and input_contact_rates variables.
+- **get_death_age()**:  This creates the initial human population with randomly chosen age, and gender. Predisposition is taken to be gamma distributed
+- **generate_ages_and_deaths()**: Step forward the population by a number of steps, where they go through aging and removing individuals when they pass their age of death. This generates an age distribution in the population which corresponds to the death_prob_by_age and ages_for_deaths parameters, which specify the probability of dying at each age.
